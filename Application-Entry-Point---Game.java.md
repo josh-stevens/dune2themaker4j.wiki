@@ -1,0 +1,15 @@
+Based on the POM.xml file, the main class of the project is the Game class.
+
+The main method runs the [Bootstrap.runAsApplication()](http://slick.ninjacave.com/javadoc/org/newdawn/slick/util/Bootstrap.html) method from the Slick2D util library. The first argument is a newly instantiated Game with the title "Dune II - The Maker", the second and third arguments are the width and height, and the final argument is a flag setting the fullscreen option to false.
+
+The Game class extends the [StateBasedGame](http://slick.ninjacave.com/javadoc/org/newdawn/slick/state/StateBasedGame.html) class from the Slick2D library. The constructor simply sets the title of the game. I think something internally in the Slick2D StateBasedGame class eventually calls initStatesList(), which is overridden by our Game class. The initStatesList() is passed the GameContainer (called container here).
+
+First, an ImageRepository is created. 
+
+Then a DuneTerrainFactory is created by passing it a newly created Theme which is passed two arguments: a terrain spritesheet loaded via the ImageRepository, and the constant Tile Size (set to 32 for this project).
+
+The game container sets vertical sync to True. I haven't noticed any changes when setting vertical sync to False, so I'm not sure what this accomplishes.
+
+A new PlayingState is instantiated and is passed the container, the terrain factory, the image repository, a newly instantiated Shroud (which is passed a spritesheet of the fog of war edges, along with the Tile Size), and the Tile Size.
+
+The playingState is then passed to the addState() function of the [StateBasedGame](http://slick.ninjacave.com/javadoc/org/newdawn/slick/state/StateBasedGame.html) parent.
