@@ -1,8 +1,45 @@
+# Game.java
+
 Based on the POM.xml file, the main class of the project is the Game class.
 
+## The main() Method
+    public static void main(String[] args) {
+        Bootstrap.runAsApplication(new Game("Dune II - The Maker"), SCREEN_WIDTH, SCREEN_HEIGHT, false);
+    }
 The main method runs the [Bootstrap.runAsApplication()](http://slick.ninjacave.com/javadoc/org/newdawn/slick/util/Bootstrap.html) method from the Slick2D util library. The first argument is a newly instantiated Game with the title "Dune II - The Maker", the second and third arguments are the width and height, and the final argument is a flag setting the fullscreen option to false.
 
-The Game class extends the [StateBasedGame](http://slick.ninjacave.com/javadoc/org/newdawn/slick/state/StateBasedGame.html) class from the Slick2D library. The constructor simply sets the title of the game. I think something internally in the Slick2D StateBasedGame class eventually calls initStatesList(), which is overridden by our Game class. The initStatesList() is passed the GameContainer (called container here).
+## The Game() Constructor
+    public Game(String title) {
+        super(title);
+    }
+The Game class extends the [StateBasedGame](http://slick.ninjacave.com/javadoc/org/newdawn/slick/state/StateBasedGame.html) class from the Slick2D library. The constructor simply sets the title of the game. 
+
+## initStatesList()
+    public void initStatesList(GameContainer container) throws SlickException {
+        ImageRepository imageRepository = new ImageRepository();
+        DuneTerrainFactory terrainFactory = new DuneTerrainFactory(
+                new Theme(
+                        imageRepository.loadAndCache("sheet_terrain.png"),
+                        TILE_SIZE
+                )
+        );
+
+        container.setVSync(false);
+
+        PlayingState playingState = new PlayingState(
+                container,
+                terrainFactory,
+                imageRepository,
+                new Shroud(
+                    imageRepository.loadAndCache("shroud_edges.png"),
+                        TILE_SIZE
+                ),
+                TILE_SIZE
+        );
+
+        addState(playingState);
+    }
+I think something internally in the Slick2D StateBasedGame class eventually calls initStatesList(), which is overridden by our Game class. The initStatesList() is passed the GameContainer (called container here).
 
 First, an ImageRepository is created. 
 
