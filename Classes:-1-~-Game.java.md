@@ -2,13 +2,13 @@
 
 Based on the POM.xml file, the main class of the project is the Game class. Classes are ordered in the wiki based on appearance order in the flow of program execution.
 
-## The main() Method
+## main()
     public static void main(String[] args) {
         Bootstrap.runAsApplication(new Game("Dune II - The Maker"), SCREEN_WIDTH, SCREEN_HEIGHT, false);
     }
 The main method runs the [Bootstrap.runAsApplication()](http://slick.ninjacave.com/javadoc/org/newdawn/slick/util/Bootstrap.html) method from the Slick2D util library. The first argument is a newly instantiated Game with the title "Dune II - The Maker", the second and third arguments are the width and height, and the final argument is a flag setting the fullscreen option to false.
 
-## The Game() Constructor
+## Game() Constructor
     public Game(String title) {
         super(title);
     }
