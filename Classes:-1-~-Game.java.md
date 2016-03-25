@@ -2,6 +2,13 @@
 
 Based on the POM.xml file, the main class of the project is the Game class. Classes are ordered in the wiki based on appearance order in the flow of program execution.
 
+## Fields
+    public static final int SCREEN_WIDTH = 800;
+    public static final int SCREEN_HEIGHT = 600;
+
+    public static final int TILE_SIZE = 32;
+These fields are self-explanatory.
+
 ## main()
     public static void main(String[] args) {
         Bootstrap.runAsApplication(new Game("Dune II - The Maker"), SCREEN_WIDTH, SCREEN_HEIGHT, false);
