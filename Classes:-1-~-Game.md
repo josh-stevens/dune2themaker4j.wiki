@@ -1,4 +1,4 @@
-# Game.java
+# Game
 
 Based on the POM.xml file, the main class of the project is the Game class. Classes are ordered in the wiki based on appearance order in the flow of program execution.
 
