@@ -1,6 +1,6 @@
 # Game.java
 
-Based on the POM.xml file, the main class of the project is the Game class.
+Based on the POM.xml file, the main class of the project is the Game class. Classes are ordered in the wiki based on appearance order in the flow of program execution.
 
 ## The main() Method
     public static void main(String[] args) {
