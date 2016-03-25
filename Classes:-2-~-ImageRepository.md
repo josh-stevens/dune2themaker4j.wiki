@@ -1,4 +1,4 @@
-# ImageRepository.java
+# ImageRepository
 
 Responsible for retrieving images, wraps the instantiation of [Image](http://slick.ninjacave.com/javadoc/org/newdawn/slick/Image.html) objects from Slick. Using the loadAndCache method will first try to fetch from cache before loading a new image.
 
