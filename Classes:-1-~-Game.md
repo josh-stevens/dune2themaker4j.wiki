@@ -48,7 +48,7 @@ The Game class extends the [StateBasedGame](http://slick.ninjacave.com/javadoc/o
     }
 I think something internally in the Slick2D StateBasedGame class eventually calls initStatesList(), which is overridden by our Game class. The initStatesList() is passed the GameContainer (called container here).
 
-First, an [ImageRepository](https://github.com/josh-stevens/dune2themaker4j/wiki/Classes:-2-~-ImageRepository.java) is created. 
+First, an [ImageRepository](https://github.com/josh-stevens/dune2themaker4j/wiki/Classes:-2-~-ImageRepository) is created. 
 
 Then a DuneTerrainFactory is created by passing it a newly created [Theme](https://github.com/josh-stevens/dune2themaker4j/wiki/Classes:-3-~-Theme) which is passed two arguments: a terrain spritesheet loaded via the ImageRepository, and the constant Tile Size (set to 32 for this project).
 
