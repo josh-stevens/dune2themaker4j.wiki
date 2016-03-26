@@ -1,4 +1,5 @@
 # Theme
+This class is instantiated by the main Game class and passed to the DuneTerrainFactory constructor. Different spritesheets could potentially be loaded by this class to create a new "skin" for the game.
 
 ## Fields
     private SpriteSheet spriteSheet;
@@ -22,8 +23,9 @@
         return this.spriteSheet.getSprite(column, row);
     }
 Notice that the spriteSheet object isn't instantiated until this method is called for the first time. This method gets a tile from the tile sheet "facing" a certain direction, meaning that it will have sand in that direction. There are 16 directions a tile can be facing, listed in the MapEditor.TerrainFacing enum:
+
     public enum TerrainFacing {
-        FULL, 
+        FULL, // completely surrounded
         LEFT,
         RIGHT,
         TOP,
@@ -32,7 +34,7 @@ Notice that the spriteSheet object isn't instantiated until this method is calle
         RIGHT_BOTTOM,
         TOP_RIGHT,
         BOTTOM_LEFT,
-        SINGLE, 
+        SINGLE, // no neighbours of same 'type'
         TOP_BOTTOM,
         TOP_RIGHT_BOTTOM,
         TOP_BOTTOM_LEFT,
@@ -40,5 +42,3 @@ Notice that the spriteSheet object isn't instantiated until this method is calle
         TOP_RIGHT_LEFT,
         RIGHT_LEFT
     }
-
-Some more text
