@@ -1,7 +1,7 @@
 # Terrain
 Each of the following classes implement the Terrain interface:
-* DuneTerrain
-    * ConcreteSlab
+* [DuneTerrain](https://github.com/josh-stevens/dune2themaker4j/wiki/Classes:-5-~-DuneTerrain)
+    * [ConcreteSlab](https://github.com/josh-stevens/dune2themaker4j/wiki/Terrains:-1-~-ConcreteSlab)
     * Mountain
     * Rock
     * Sand
