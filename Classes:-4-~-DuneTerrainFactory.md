@@ -1,5 +1,5 @@
 # DuneTerrainFactory
-Used to instantiate various objects that implement the Terrain interface.
+Used to instantiate various objects that implement the [Terrain](https://github.com/josh-stevens/dune2themaker4j/wiki/Interfaces:-1-~-Terrain) interface.
 
 ## Fields
     private final Theme theme;
