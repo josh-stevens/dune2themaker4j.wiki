@@ -1,2 +1,8 @@
 # Concrete Slab
-This guy doesn't do much. It implements ConstructionGround and Destructable. Currently, getHealth() returns 0 and doDamage() does nothing. Like all DuneTerrains, you can instantiate it with ConcreteSlab(theme) and use its method getTerrainType() to get the int corresponding to its terrain type.
+This guy doesn't do much. It implements ConstructionGround and Destructable. 
+
+It's instantiated by the DuneTerrainFactory.create() method.
+
+The ConstructionGround interface is just a marker interface to signal that this DuneTerrain can be built upon.
+
+The Destructable interface requires the methods getHealth() and doDamage(). The health currently returns as 0 and doDamage does nothing.
