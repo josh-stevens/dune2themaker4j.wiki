@@ -1,7 +1,7 @@
 # Concrete Slab
 This guy doesn't do much. It implements ConstructionGround and Destructable. 
 
-It's instantiated by the DuneTerrainFactory.create() method.
+It's instantiated by the [DuneTerrainFactory.create()](https://github.com/josh-stevens/dune2themaker4j/wiki/Classes:-4-~-DuneTerrainFactory#create) method.
 
 The ConstructionGround interface is just a marker interface to signal that this DuneTerrain can be built upon.
 
