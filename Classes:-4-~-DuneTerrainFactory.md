@@ -1,5 +1,5 @@
 # DuneTerrainFactory
-Used to instantiate various objects that implement the Terrain class
+Used to instantiate various objects that implement the Terrain interface.
 
 ## Fields
     private final Theme theme;
