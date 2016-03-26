@@ -50,7 +50,7 @@ I think something internally in the Slick2D StateBasedGame class eventually call
 
 First, an [ImageRepository](https://github.com/josh-stevens/dune2themaker4j/wiki/Classes:-2-~-ImageRepository) is created. 
 
-Then a DuneTerrainFactory is created by passing it a newly created [Theme](https://github.com/josh-stevens/dune2themaker4j/wiki/Classes:-3-~-Theme) which is passed two arguments: a terrain spritesheet loaded via the ImageRepository, and the constant Tile Size (set to 32 for this project).
+Then a [DuneTerrainFactory](https://github.com/josh-stevens/dune2themaker4j/wiki/Classes%3A-4-~-DuneTerrainFactory) is created by passing it a newly created [Theme](https://github.com/josh-stevens/dune2themaker4j/wiki/Classes:-3-~-Theme) which is passed two arguments: a terrain spritesheet loaded via the ImageRepository, and the constant Tile Size (set to 32 for this project).
 
 The game container sets vertical sync to True. I haven't noticed any changes when setting vertical sync to False, so I'm not sure what this accomplishes.
 
