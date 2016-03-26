@@ -30,7 +30,7 @@ Used to instantiate various objects that implement the [Terrain](https://github.
                 throw new IndexOutOfBoundsException("Invalid value for terrainType: " + terrainType);
         }
     }
-Returns a Terrain object of a specified type. The options are:
+Returns a [Terrain](https://github.com/josh-stevens/dune2themaker4j/wiki/Interfaces:-1-~-Terrain) object of a specified type. The options are:
 * Sand
 * Rock
 * SandHill
